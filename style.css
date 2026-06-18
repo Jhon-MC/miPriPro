@@ -1,0 +1,65 @@
+body {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    padding: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#seccion-presupuesto {
+    padding: 10px;
+    border-bottom: 1px solid #cccccc;
+    margin-bottom: 20px;
+}
+
+#seccion-lista {
+    padding: 10px;
+}
+
+button {
+    background-color: rgb(49, 48, 48);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input {
+    border: 2px solid #cccccc;
+    border-radius: 5px;
+    padding: 5px 5px;
+    outline: none;
+    text-align: center;
+    width: 30%
+}
+
+#seccion-total {
+    padding: 10px;
+}
+
+#seccion-lista {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#total {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.dentro-presupuesto {
+    color: #2e7d32;
+}
+
+.fuera-presupuesto {
+    color: #c62828;
+}
+
+.contenedor-formulario {
+    border: 2px solid #cccccc;
+    padding: 20px;
+    border-radius: 15px;
+}
